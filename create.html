@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/create.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="main-div">
+      <div class="form-div">
+        <h1>Create Account</h1>
+        <div class="content-div">
+          <form action="index.html" onsubmit="return validation()">
+            <div class="name-div">
+              <div class="first-name-div">
+                <label for="first-name-input" id="first-name-label">First Name : </label>
+                <input
+                  id="first-name-input"
+                  type="text"
+                  placeholder="enter your first name"
+                />
+              </div>
+              <div class="last-name-div">
+                <label for="last-name-input" id="last-name-label">Last Name : </label>
+                <input
+                  id="last-name-input"
+                  type="text"
+                  placeholder="enter your last name"
+                />
+              </div>
+            </div>
+
+            <div class="email-phone-div">
+              <div class="mail-div">
+                <label for="email-input" id="email-label">Email : </label>
+                <input
+                  id="email-input"
+                  type="text"
+                  placeholder="enter your email address"
+                />
+              </div>
+              <div class="phone-div">
+                <label for="phone-input" id="phone-label">Phone Number : </label>
+                <input
+                  id="phone-input"
+                  type="text"
+                  placeholder="enter your phone number"
+                />
+              </div>
+            </div>
+
+            <div class="password-div">
+              <div class="pass-div">
+                <label for="pass-input" id="pass-label">Password : </label>
+                <input
+                  id="pass-input"
+                  type="password"
+                  placeholder="enter your password"
+                />
+              </div>
+              <div class="con-pass-div">
+                <label for="confirm-pass-input" id="confirm-pass-label">Confirm Password : </label>
+                <input
+                  id="confirm-pass-input"
+                  type="password"
+                  placeholder="confirm your password"
+                />
+              </div>
+            </div>
+
+            <div class="gender-birth-div">
+              <div class="gender-div">
+                <label id="gender-label">Gender : </label>
+                <div class="male-div">
+                  <label>Male</label>
+                  <input id="gender-male-label" type="radio" name="gen" />
+                </div>
+                <div class="female-div">
+                  <label>Female</label>
+                  <input id="gender-femal-label" type="radio" name="gen" />
+                </div>
+              </div>
+              <div class="birth-div">
+                <label for="birth" id="birth-label">Birthdate : </label>
+                <div id="birth" class="date-input-div">
+                  <input type="date" id="birt-input" />
+                </div>
+              </div>
+            </div>
+
+            <div class="buttons-div">
+              <input type="reset" value="Reset" class="btn" />
+              <input id="submitButton" type="submit" value="Register" class="btn"  />
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

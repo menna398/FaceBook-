@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/master.css" />
+    <title>Facebook-Login-manonaa</title>
+  </head>
+  <body>
+    <div class="main-page-div">
+      <div class="left-section">
+        <h1>Facebook</h1>
+        <p>Connect with friends and the world around you on Facebook.</p>
+      </div>
+      <div class="right-section">
+        <div class="form-div">
+          <form action="login.html" onsubmit="return vali()">
+            <label for="email-input" id="email-labell"></label>
+            <input
+              type="text"
+              class="email-input"
+              placeholder="Email address or phone number"
+              id="email-inputt"
+            />
+            <label for="pass-input" id="pass-labell"></label>
+            <input type="password" class="pass-input" placeholder="Password" id="pass-inputt" />
+            <div class="pass-checkbox">
+              <input type="checkbox" id="show-pass" />
+              <label for="show-pass">Show Password</label>
+            </div>
+            <input type="submit" class="submit-input" value="Log in" />
+            <a href="">Forget Password?</a>
+            <hr />
+          </form>
+          <a href="create.html">
+            <button>Create New Account</button>
+          </a>
+        </div>
+        <div class="under-form">
+          <a href="">create a page</a>
+          <p>for a celebrity, brand or business.</p>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>
